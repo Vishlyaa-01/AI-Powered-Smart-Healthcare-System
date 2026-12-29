@@ -1,0 +1,19 @@
+{
+    "model_name": "NHANES Diabetes History Classifier",
+    "model_version": "1.0",
+    "algorithm": "Logistic Regression",
+    "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "avg_systolic_bp",
+        "avg_diastolic_bp"
+    ],
+    "target": "Self-reported previous diabetes diagnosis",
+    "dataset": "CDC NHANES 2017-2018",
+    "training_samples": 4078,
+    "reserved_test_samples": 1020,
+    "random_state": 42,
+    "clinical_use": false,
+    "limitations": "Educational research classifier. Not validated for diagnosis, screening, treatment decisions or future disease risk."
+}

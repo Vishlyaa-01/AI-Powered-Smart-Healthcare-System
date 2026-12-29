@@ -1,0 +1,2032 @@
+﻿
+/* =========================================
+   SMARTHEALTHCARE - GLOBAL DESIGN SYSTEM
+   ========================================= */
+
+:root {
+    --healthcare-primary: #087f8c;
+    --healthcare-primary-dark: #066875;
+    --healthcare-navy: #102a43;
+    --healthcare-light: #eaf6f7;
+    --healthcare-background: #f4f8fa;
+    --healthcare-text: #243447;
+    --healthcare-muted: #52657a;
+    --healthcare-border: #e4edf2;
+    --healthcare-white: #ffffff;
+}
+
+/* Global Layout */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--healthcare-background);
+    color: var(--healthcare-text);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.body-content {
+    margin-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Typography */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--healthcare-navy);
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn-healthcare:not(:disabled):not(.disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(8, 127, 140, 0.18);
+}
+
+.btn-healthcare:active {
+    transform: translateY(0);
+}
+
+/* Cards */
+
+.card {
+    border-radius: 14px;
+}
+
+.shadow-sm {
+    box-shadow: 0 4px 16px rgba(16, 42, 67, 0.06) !important;
+}
+
+/* Interactive Dashboard Cards */
+
+.dashboard-card {
+    background: #ffffff;
+    border: 1px solid var(--healthcare-border);
+    border-radius: 14px;
+    height: 100%;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .dashboard-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 24px rgba(16, 42, 67, 0.10);
+    }
+
+/* Form Controls */
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border-color: #d3dfe7;
+    min-height: 44px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: var(--healthcare-primary);
+        box-shadow: 0 0 0 3px rgba(8, 127, 140, 0.12);
+    }
+
+textarea.form-control {
+    min-height: 90px;
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--healthcare-navy);
+}
+
+/* Tables */
+
+.table {
+    vertical-align: middle;
+}
+
+    .table > thead > tr > th {
+        background-color: var(--healthcare-light);
+        color: var(--healthcare-navy);
+        font-weight: 600;
+        padding: 12px;
+    }
+
+    .table > tbody > tr > td {
+        padding: 12px;
+        border-color: var(--healthcare-border);
+    }
+
+/* Alerts */
+
+.alert {
+    border-radius: 10px;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+}
+
+/* Reusable Animations */
+
+@keyframes healthcareFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes healthcareSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: healthcareFadeIn 0.6s ease both;
+}
+
+.animate-slide-up {
+    animation: healthcareSlideUp 0.6s ease both;
+}
+
+.animation-delay-1 {
+    animation-delay: 0.1s;
+}
+
+.animation-delay-2 {
+    animation-delay: 0.2s;
+}
+
+.animation-delay-3 {
+    animation-delay: 0.3s;
+}
+
+/* Responsive Layout */
+
+@media screen and (min-width: 768px) {
+    .body-content {
+        padding: 0;
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .animate-fade-in,
+    .animate-slide-up {
+        animation: none !important;
+    }
+
+    .btn,
+    .dashboard-card,
+    .healthcare-card,
+    .form-control,
+    .form-select {
+        transition: none !important;
+    }
+
+        .btn-healthcare:hover,
+        .dashboard-card:hover,
+        .healthcare-card:hover {
+            transform: none !important;
+        }
+}
+
+/* =========================================
+   ABOUT AND CONTACT PAGES
+   ========================================= */
+
+.public-page-hero {
+    background: linear-gradient(120deg, #e0f4f5, #f7fafc);
+    padding: 70px 0;
+}
+
+.public-page-tag {
+    display: inline-block;
+    background-color: #d4eeef;
+    color: #087f8c;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.public-page-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 750;
+    color: #102a43;
+    line-height: 1.2;
+}
+
+.public-page-description {
+    font-size: 1.08rem;
+    color: #52657a;
+    line-height: 1.8;
+}
+
+.public-section {
+    padding: 65px 0;
+}
+
+.public-section-heading {
+    font-weight: 700;
+    color: #102a43;
+}
+
+.public-page-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 22px;
+    box-shadow: 0 15px 35px rgba(16, 42, 67, 0.12);
+}
+
+.info-card {
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 18px;
+    padding: 30px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(16, 42, 67, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+    .info-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 28px rgba(8, 127, 140, 0.10);
+    }
+
+    .info-card h4,
+    .info-card h5 {
+        font-weight: 650;
+        margin-bottom: 15px;
+    }
+
+.info-icon {
+    width: 58px;
+    height: 58px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e0f4f5;
+    color: #087f8c;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+    .info-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+.public-accent-section {
+    background-color: #eaf6f7;
+}
+
+.public-cta {
+    background: linear-gradient(120deg, #102a43, #087f8c);
+    border-radius: 22px;
+    color: #ffffff;
+    padding: 45px 30px;
+    text-align: center;
+}
+
+    .public-cta h2,
+    .public-cta h3 {
+        color: #ffffff;
+    }
+
+    .public-cta p {
+        color: #e0f4f5;
+    }
+
+.contact-detail {
+    padding: 20px 0;
+    border-bottom: 1px solid #e4edf2;
+}
+
+    .contact-detail:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .contact-detail h5 {
+        margin-bottom: 8px;
+        color: #102a43;
+    }
+
+@media (max-width: 991.98px) {
+    .public-page-hero {
+        padding: 45px 0;
+    }
+
+    .public-page-image {
+        height: 320px;
+    }
+
+    .public-section {
+        padding: 45px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .info-card {
+        transition: none;
+    }
+
+        .info-card:hover {
+            transform: none;
+        }
+}
+
+/* =========================================
+   AUTHENTICATION AND REGISTRATION
+   ========================================= */
+
+.auth-section {
+    background: linear-gradient(120deg, #eaf6f7, #f4f8fa);
+    min-height: 80vh;
+    padding: 65px 0;
+}
+
+.auth-shell {
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(16, 42, 67, 0.10);
+    max-width: 1100px;
+    margin: auto;
+}
+
+.auth-visual {
+    position: relative;
+    min-height: 600px;
+    height: 100%;
+    background: #102a43;
+    overflow: hidden;
+}
+
+.auth-visual-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.auth-visual-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient( 180deg, rgba(16, 42, 67, 0.12), rgba(16, 42, 67, 0.92) );
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+    color: #ffffff;
+}
+
+    .auth-visual-overlay h2 {
+        color: #ffffff;
+        font-size: 2.2rem;
+        font-weight: 700;
+    }
+
+    .auth-visual-overlay p {
+        color: #e0f4f5;
+    }
+
+.auth-form-panel {
+    padding: 50px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.auth-heading {
+    color: #102a43;
+    font-size: 2rem;
+    font-weight: 750;
+}
+
+.auth-subtitle {
+    color: #52657a;
+    margin-bottom: 30px;
+}
+
+.auth-form-panel .form-control {
+    min-height: 48px;
+    padding: 12px 15px;
+}
+
+.auth-form-panel .form-text {
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.auth-submit {
+    min-height: 48px;
+    font-weight: 600;
+}
+
+.auth-link {
+    color: #087f8c;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .auth-link:hover {
+        color: #066875;
+        text-decoration: underline;
+    }
+
+/* Password Visibility */
+
+.password-wrapper {
+    position: relative;
+}
+
+    .password-wrapper .form-control {
+        padding-right: 65px;
+    }
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #087f8c;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 5px;
+}
+
+/* Registration Role Selection */
+
+.role-selection-card {
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 22px;
+    padding: 32px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 20px rgba(16, 42, 67, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+    .role-selection-card:hover {
+        transform: translateY(-8px);
+        border-color: #87cbd0;
+        box-shadow: 0 15px 35px rgba(8, 127, 140, 0.12);
+    }
+
+.role-icon {
+    width: 76px;
+    height: 76px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #e0f4f5;
+    color: #087f8c;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+    .role-icon svg {
+        width: 38px;
+        height: 38px;
+    }
+
+.role-selection-card h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.role-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 30px;
+}
+
+    .role-feature-list li {
+        color: #52657a;
+        font-size: 0.9rem;
+        padding: 8px 0;
+    }
+
+        .role-feature-list li::before {
+            content: "\2713";
+            color: #087f8c;
+            font-weight: 700;
+            margin-right: 10px;
+        }
+
+.role-note {
+    background: #eaf6f7;
+    color: #066875;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 991.98px) {
+    .auth-section {
+        padding: 35px 0;
+    }
+
+    .auth-visual {
+        min-height: 320px;
+    }
+
+    .auth-form-panel {
+        padding: 35px 25px;
+    }
+
+    .auth-visual-overlay {
+        padding: 25px;
+    }
+
+        .auth-visual-overlay h2 {
+            font-size: 1.7rem;
+        }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .role-selection-card {
+        transition: none;
+    }
+
+        .role-selection-card:hover {
+            transform: none;
+        }
+}
+
+/* =========================================
+   REGISTRATION FORMS
+   ========================================= */
+
+.registration-section {
+    background: linear-gradient(120deg, #eaf6f7, #f4f8fa);
+    min-height: 80vh;
+    padding: 50px 15px;
+}
+
+.registration-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+    .registration-header h2 {
+        font-size: clamp(1.8rem, 3vw, 2.6rem);
+        font-weight: 750;
+        color: #102a43;
+    }
+
+.registration-card {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(16, 42, 67, 0.08);
+}
+
+    .registration-card.patient-registration {
+        max-width: 800px;
+    }
+
+.registration-group-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #102a43;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+    padding: 14px 18px;
+    background: #eaf6f7;
+    border-radius: 10px;
+}
+
+.registration-group-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    background: #087f8c;
+    color: #ffffff;
+    border-radius: 9px;
+    font-size: 0.9rem;
+}
+
+.registration-card .form-label {
+    color: #243447;
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin-bottom: 8px;
+}
+
+.registration-card .form-control,
+.registration-card .form-select {
+    min-height: 46px;
+    padding: 11px 14px;
+    border-radius: 9px;
+}
+
+.registration-card .password-wrapper .form-control {
+    padding-right: 65px;
+}
+
+.registration-card .form-control:focus,
+.registration-card .form-select:focus {
+    border-color: #087f8c;
+    box-shadow: 0 0 0 0.2rem rgba(8,127,140,0.12);
+}
+
+.registration-card hr {
+    border-color: #cbdde3;
+    margin: 30px 0;
+}
+
+.registration-submit {
+    min-height: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.registration-notice {
+    background: #eaf6f7;
+    border-left: 4px solid #087f8c;
+    border-radius: 8px;
+    padding: 16px;
+    color: #52657a;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+.registration-navigation {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 767.98px) {
+    .registration-section {
+        padding: 30px 12px;
+    }
+
+    .registration-card {
+        padding: 22px;
+        border-radius: 16px;
+    }
+}
+
+/* =========================================
+   ROLE-BASED DASHBOARDS
+   ========================================= */
+
+.portal-dashboard {
+    background: #f4f8fa;
+    min-height: 80vh;
+    padding: 40px 0 60px;
+}
+
+.portal-welcome {
+    background: linear-gradient(120deg, #dff3f4, #f0fafb);
+    border: 1px solid #d5e9eb;
+    border-radius: 24px;
+    padding: 40px;
+    overflow: hidden;
+}
+
+.portal-tag {
+    display: inline-block;
+    color: #087f8c;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.portal-welcome-title {
+    display: block;
+    color: #102a43;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 750;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.portal-welcome-description {
+    color: #52657a;
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.portal-welcome-image {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: auto;
+}
+
+/* Unique Identification Code */
+
+.portal-identity-card {
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(16,42,67,0.04);
+}
+
+.portal-identity-code {
+    display: block;
+    color: #102a43;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+.portal-copy-btn {
+    color: #087f8c;
+    border: 1px solid #087f8c;
+    background: #ffffff;
+    font-weight: 600;
+}
+
+    .portal-copy-btn:hover {
+        background: #087f8c;
+        color: #ffffff;
+    }
+
+/* Dashboard Services */
+
+.portal-section-heading {
+    color: #102a43;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.portal-service-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 18px;
+    padding: 26px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(16,42,67,0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+    .portal-service-card:hover,
+    .portal-service-card:focus-within {
+        transform: translateY(-5px);
+        border-color: #9dd4d8;
+        box-shadow: 0 12px 28px rgba(8,127,140,0.10);
+    }
+
+.portal-service-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    background: #e0f4f5;
+    color: #087f8c;
+    border-radius: 14px;
+    flex-shrink: 0;
+    margin-bottom: 18px;
+}
+
+    .portal-service-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+.portal-service-card h4 {
+    color: #102a43;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.portal-service-card p {
+    color: #52657a;
+    font-size: 0.92rem;
+    line-height: 1.7;
+}
+
+.portal-service-link {
+    display: inline-block;
+    color: #087f8c;
+    font-size: 0.92rem;
+    font-weight: 650;
+    text-decoration: none;
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+    .portal-service-link:hover {
+        color: #066875;
+        text-decoration: underline;
+    }
+
+/* AI Recommendation Banner */
+
+.portal-ai-banner {
+    background: linear-gradient(120deg, #102a43, #124c5c);
+    border-radius: 22px;
+    padding: 38px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+    .portal-ai-banner h2 {
+        color: #ffffff;
+        font-weight: 700;
+    }
+
+    .portal-ai-banner p {
+        color: #dce7ee;
+    }
+
+    .portal-ai-banner .portal-tag {
+        color: #a3e4e7;
+    }
+
+.portal-ai-symbol {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 180px;
+}
+
+    .portal-ai-symbol svg {
+        width: 150px;
+        height: 150px;
+        color: #a3e4e7;
+    }
+
+.portal-ai-disclaimer {
+    color: #dce7ee;
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
+
+@media (max-width: 767.98px) {
+
+    .portal-dashboard {
+        padding: 25px 0 40px;
+    }
+
+    .portal-welcome,
+    .portal-ai-banner {
+        padding: 25px;
+        border-radius: 16px;
+    }
+
+    .portal-welcome-image {
+        height: 190px;
+        margin-top: 20px;
+    }
+
+    .portal-identity-card {
+        padding: 18px;
+    }
+
+    .portal-service-card {
+        padding: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .portal-service-card {
+        transition: none;
+    }
+
+        .portal-service-card:hover,
+        .portal-service-card:focus-within {
+            transform: none;
+        }
+}
+
+/* =========================================
+   PHASE 29.10 - SMART HEALTH RECOMMENDATION
+   ========================================= */
+
+.assessment-page {
+    background: #f4f8fa;
+    padding: 45px 0 65px;
+    min-height: 80vh;
+}
+
+/* Recommendation Hero */
+
+.assessment-hero {
+    background: linear-gradient(120deg, #102a43, #087f8c);
+    border-radius: 24px;
+    padding: 40px;
+    color: #fff;
+    overflow: hidden;
+}
+
+    .assessment-hero h1 {
+        color: #fff;
+        font-size: clamp(1.8rem, 4vw, 2.7rem);
+        font-weight: 750;
+        margin: 18px 0;
+    }
+
+    .assessment-hero p {
+        color: #e0f4f5;
+        line-height: 1.8;
+        max-width: 750px;
+    }
+
+.assessment-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+}
+
+.assessment-hero-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #a3e4e7;
+}
+
+    .assessment-hero-icon svg {
+        width: 170px;
+        max-width: 100%;
+        height: auto;
+    }
+
+/* Recommendation Workflow */
+
+.assessment-step {
+    background: #fff;
+    border: 1px solid #e4edf2;
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.assessment-step-number {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: #eaf6f7;
+    color: #087f8c;
+    font-weight: 750;
+    font-size: 1.2rem;
+}
+
+.assessment-step h6 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.assessment-step p {
+    font-size: 0.85rem;
+    color: #52657a;
+    margin: 0;
+}
+
+/* Main Assessment Card */
+
+.assessment-card {
+    background: #fff;
+    border: 1px solid #e4edf2;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 8px 30px rgba(16, 42, 67, 0.05);
+}
+
+    .assessment-card h2 {
+        font-size: 1.6rem;
+        font-weight: 700;
+    }
+
+
+/* Responsive Symptom Selection */
+
+.symptom-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+.symptom-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f8fafc;
+    border: 1px solid #e4edf2;
+    border-radius: 12px;
+    padding: 18px;
+    min-height: 75px;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .symptom-option:hover {
+        background: #eaf6f7;
+        border-color: #087f8c;
+        box-shadow: 0 4px 12px rgba(8, 127, 140, 0.08);
+    }
+
+    .symptom-option.is-selected {
+        background: #eaf6f7;
+        border-color: #087f8c;
+    }
+
+    .symptom-option input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin: 0;
+        flex-shrink: 0;
+        accent-color: #087f8c;
+        cursor: pointer;
+    }
+
+    .symptom-option label {
+        cursor: pointer;
+        color: #243447;
+        font-size: 0.95rem;
+        font-weight: 500;
+        flex: 1;
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    .symptom-option:focus-within {
+        outline: 2px solid #087f8c;
+        outline-offset: 3px;
+    }
+
+    /* Emergency Symptoms */
+
+    .symptom-option.is-emergency {
+        background: #fff7f7;
+        border-color: #f2d4d4;
+    }
+
+        .symptom-option.is-emergency label {
+            color: #a61b29;
+        }
+
+        .symptom-option.is-emergency input {
+            accent-color: #dc3545;
+        }
+
+        .symptom-option.is-emergency:hover,
+        .symptom-option.is-emergency.is-selected {
+            background: #fce8e8;
+            border-color: #dc3545;
+        }
+
+/* Symptom Selection Toolbar */
+
+.symptom-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.symptom-counter {
+    color: #087f8c;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-clear-symptoms {
+    background: #fff;
+    color: #52657a;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+    .btn-clear-symptoms:hover:not(:disabled) {
+        background: #fce8e8;
+        color: #a61b29;
+        border-color: #dc3545;
+    }
+
+    .btn-clear-symptoms:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+@media (prefers-reduced-motion: reduce) {
+    .symptom-option {
+        transition: none;
+    }
+}
+
+/* Safety Disclaimer */
+
+.assessment-disclaimer {
+    background: #fff8e6;
+    border: 1px solid #f2dfad;
+    border-radius: 12px;
+    padding: 20px;
+    color: #664d03;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.assessment-submit {
+    min-height: 50px;
+    font-weight: 600;
+    padding: 12px 28px;
+}
+
+/* Recommendation Results */
+
+.assessment-result {
+    background: #fff;
+    border: 1px solid #e4edf2;
+    border-left: 5px solid #087f8c;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.05);
+}
+
+    .assessment-result h2 {
+        font-size: 1.6rem;
+        font-weight: 700;
+    }
+
+.assessment-result-box {
+    background: #eaf6f7;
+    border-radius: 12px;
+    padding: 22px;
+    height: 100%;
+}
+
+.assessment-result-label {
+    display: block;
+    color: #52657a;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.assessment-specialization {
+    color: #087f8c;
+    font-size: 1.5rem;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.assessment-urgency {
+    color: #087f8c;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.assessment-result-text {
+    color: #243447;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* Emergency Result State */
+
+.assessment-result-emergency {
+    background: #fff7f7;
+    border-color: #f2c4c8;
+    border-left: 5px solid #dc3545;
+}
+
+    .assessment-result-emergency h2,
+    .assessment-result-emergency .assessment-specialization,
+    .assessment-result-emergency .assessment-urgency,
+    .assessment-result-emergency .assessment-result-text {
+        color: #a61b29;
+    }
+
+    .assessment-result-emergency .assessment-result-box {
+        background: #fce8e8;
+    }
+
+/* Recommended Doctors */
+
+.assessment-doctors-table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+    .assessment-doctors-table th {
+        background: #eaf6f7;
+        color: #102a43;
+        white-space: nowrap;
+    }
+
+    .assessment-doctors-table td,
+    .assessment-doctors-table th {
+        padding: 15px;
+    }
+
+/* Responsive Layout */
+
+@media (max-width: 991.98px) {
+    .symptom-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .assessment-hero {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .symptom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .assessment-card,
+    .assessment-result,
+    .assessment-hero {
+        padding: 22px;
+    }
+
+    .assessment-page {
+        padding: 25px 0 40px;
+    }
+
+    .assessment-submit {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .symptom-grid > span {
+        transition: none;
+    }
+}
+
+/* =========================================
+   PHASE 29.10.2 - ML DEMONSTRATION
+   ========================================= */
+
+.ml-page {
+    background: #f4f8fa;
+    min-height: 80vh;
+    padding: 45px 0 65px;
+}
+
+/* Model Information Cards */
+
+.ml-info-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fff;
+    border: 1px solid #e4edf2;
+    border-radius: 16px;
+    padding: 22px;
+    height: 100%;
+    box-shadow: 0 5px 18px rgba(16, 42, 67, 0.04);
+}
+
+.ml-info-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf6f7;
+    color: #087f8c;
+    border-radius: 14px;
+}
+
+    .ml-info-icon svg {
+        width: 27px;
+        height: 27px;
+    }
+
+.ml-info-label {
+    display: block;
+    color: #52657a;
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+}
+
+.ml-info-value {
+    color: #102a43;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* ML Assessment Panels */
+
+.ml-panel {
+    background: #fff;
+    border: 1px solid #e4edf2;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.05);
+}
+
+.ml-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+    .ml-panel-heading h2 {
+        color: #102a43;
+        font-size: 1.35rem;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .ml-panel-heading p {
+        color: #52657a;
+        font-size: 0.85rem;
+        margin-bottom: 0;
+    }
+
+/* Fictional Measurement Inputs */
+
+.ml-field-label {
+    color: #243447;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.ml-readonly-input {
+    background: #f4f8fa !important;
+    color: #102a43 !important;
+    font-weight: 600;
+    min-height: 50px;
+    border-color: #dce6ec;
+    padding: 12px 15px;
+    cursor: default;
+}
+
+    .ml-readonly-input:focus {
+        background: #f4f8fa;
+        border-color: #087f8c;
+    }
+
+.ml-input-note {
+    background: #eaf6f7;
+    color: #066875;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.ml-run-button {
+    min-height: 50px;
+    font-weight: 600;
+    padding: 12px 24px;
+}
+
+/* Model Output */
+
+.ml-output-box {
+    background: #eaf6f7;
+    border: 1px solid #d4ebed;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 18px;
+}
+
+.ml-output-score {
+    background: #f4f8fa;
+    border-color: #e4edf2;
+}
+
+.ml-output-label {
+    display: block;
+    color: #52657a;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.ml-output-value {
+    display: block;
+    color: #087f8c;
+    font-size: 2.3rem;
+    line-height: 1.3;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.ml-output-score .ml-output-value {
+    color: #102a43;
+}
+
+.ml-output-description {
+    color: #52657a;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.ml-message {
+    display: block;
+    color: #52657a;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Demonstration History */
+
+.ml-history-table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+    .ml-history-table th {
+        background: #eaf6f7;
+        color: #102a43;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .ml-history-table th,
+    .ml-history-table td {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+
+        .ml-history-table td:first-child {
+            font-family: Consolas, monospace;
+            font-size: 0.8rem;
+            overflow-wrap: anywhere;
+            min-width: 200px;
+        }
+
+        .ml-history-table td:last-child {
+            white-space: nowrap;
+        }
+
+/* Responsive Layout */
+
+@media (max-width: 991.98px) {
+
+    .ml-panel {
+        padding: 25px;
+    }
+
+    .ml-info-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .ml-page {
+        padding: 25px 0 40px;
+    }
+
+    .ml-panel {
+        padding: 20px;
+    }
+
+    .ml-output-box {
+        padding: 18px;
+    }
+
+    .ml-output-value {
+        font-size: 1.9rem;
+    }
+
+    .ml-run-button {
+        width: 100%;
+    }
+}
+/* =========================================
+   PHASE 29.11 - INTERNAL FORMS AND TABLES
+   ========================================= */
+
+.healthcare-inner-page {
+    background: var(--healthcare-background);
+    min-height: 80vh;
+    padding: 45px 0 65px;
+}
+
+/* Internal Page Header */
+
+.healthcare-page-header {
+    background: linear-gradient(120deg, #102a43, #087f8c);
+    border-radius: 22px;
+    padding: 35px;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+    .healthcare-page-header h1 {
+        color: #ffffff;
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        font-weight: 750;
+        margin: 12px 0;
+    }
+
+    .healthcare-page-header p {
+        color: #e0f4f5;
+        margin-bottom: 0;
+        line-height: 1.8;
+    }
+
+.healthcare-page-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+}
+
+/* Internal Content Panels */
+
+.healthcare-panel {
+    background: #ffffff;
+    border: 1px solid #e4edf2;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 8px 25px rgba(16, 42, 67, 0.05);
+}
+
+.healthcare-panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.healthcare-panel-icon {
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf6f7;
+    color: #087f8c;
+    border-radius: 14px;
+}
+
+    .healthcare-panel-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+.healthcare-panel-heading h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.healthcare-panel-heading p {
+    color: #52657a;
+    font-size: 0.88rem;
+    margin-bottom: 0;
+}
+
+/* Form Sections */
+
+.healthcare-form-panel {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.healthcare-form-group {
+    margin-bottom: 28px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid #e4edf2;
+}
+
+.healthcare-form-group-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #102a43;
+    margin-bottom: 22px;
+}
+
+.healthcare-group-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    background: #eaf6f7;
+    color: #087f8c;
+    border-radius: 9px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.healthcare-panel .form-label {
+    color: #243447;
+    font-size: 0.92rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.healthcare-panel .form-control,
+.healthcare-panel .form-select {
+    min-height: 48px;
+    border-radius: 9px;
+}
+
+.healthcare-panel textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.healthcare-field-help {
+    color: #52657a;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.healthcare-form-note {
+    background: #eaf6f7;
+    border-left: 4px solid #087f8c;
+    color: #066875;
+    border-radius: 9px;
+    padding: 15px 18px;
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+.healthcare-action-button {
+    min-height: 48px;
+    padding: 12px 24px;
+    font-weight: 600;
+}
+
+.healthcare-back-link {
+    display: inline-block;
+    color: #087f8c;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+    .healthcare-back-link:hover {
+        color: #066875;
+        text-decoration: underline;
+    }
+
+/* Responsive Data Tables */
+
+.healthcare-data-table {
+    vertical-align: middle;
+    margin-bottom: 0;
+    width: 100%;
+    font-size: 0.9rem;
+}
+
+    .healthcare-data-table th {
+        background-color: #eaf6f7 !important;
+        color: #102a43 !important;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .healthcare-data-table th,
+    .healthcare-data-table td {
+        padding: 15px !important;
+        border-color: #e4edf2;
+    }
+
+    .healthcare-data-table td {
+        color: #243447;
+        overflow-wrap: anywhere;
+    }
+
+    .healthcare-data-table .healthcare-code-cell {
+        font-family: Consolas, monospace;
+        font-size: 0.8rem;
+        min-width: 180px;
+        max-width: 240px;
+        overflow-wrap: anywhere;
+    }
+
+.healthcare-nowrap {
+    white-space: nowrap;
+}
+
+.healthcare-reason-cell {
+    min-width: 180px;
+    max-width: 300px;
+    overflow-wrap: anywhere;
+}
+
+/* Status Indicators */
+
+.healthcare-status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    background: #edf2f7;
+    color: #52657a;
+}
+
+    .healthcare-status[data-status="Pending"] {
+        background: #fff3cd;
+        color: #856404;
+    }
+
+    .healthcare-status[data-status="Approved"],
+    .healthcare-status[data-status="Confirmed"],
+    .healthcare-status[data-status="Verified"],
+    .healthcare-status[data-status="Completed"],
+    .healthcare-status[data-status="Active"] {
+        background: #dff3e6;
+        color: #146c43;
+    }
+
+    .healthcare-status[data-status="Rejected"],
+    .healthcare-status[data-status="Cancelled"] {
+        background: #fce8e8;
+        color: #a61b29;
+    }
+
+/* Empty Table State */
+
+.healthcare-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #52657a;
+}
+
+    .healthcare-empty-state svg {
+        display: block;
+        width: 52px;
+        height: 52px;
+        color: #087f8c;
+        margin: 0 auto 18px;
+    }
+
+    .healthcare-empty-state h5 {
+        font-weight: 700;
+    }
+
+/* Responsive Layout */
+
+@media (max-width: 767.98px) {
+    .healthcare-inner-page {
+        padding: 25px 0 40px;
+    }
+
+    .healthcare-page-header,
+    .healthcare-panel {
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .healthcare-panel-heading h2 {
+        font-size: 1.15rem;
+    }
+
+    .healthcare-data-table th,
+    .healthcare-data-table td {
+        padding: 12px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .healthcare-action-button {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   PHASE 29.11.2 - PATIENT HEALTH RECORDS
+   ========================================= */
+
+.healthcare-record-panel {
+    margin-top: 0;
+}
+
+.healthcare-record-intro {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+    .healthcare-record-intro h2 {
+        font-size: 1.35rem;
+        font-weight: 700;
+        margin-bottom: 5px;
+    }
+
+    .healthcare-record-intro p {
+        color: #52657a;
+        font-size: 0.88rem;
+        margin-bottom: 0;
+    }
+
+/* Readable Record Table Columns */
+
+.healthcare-record-table th {
+    white-space: nowrap;
+}
+
+.healthcare-record-table td {
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+.healthcare-record-table .record-text-cell {
+    min-width: 180px;
+    max-width: 310px;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
+}
+
+.healthcare-record-table .record-details-cell {
+    min-width: 290px;
+    max-width: 410px;
+}
+
+/* Nested Medicine and Test Result Cards */
+
+.healthcare-record-detail {
+    background: #f8fbfc;
+    border: 1px solid #e4edf2;
+    border-left: 3px solid #087f8c;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+    .healthcare-record-detail:last-child {
+        margin-bottom: 0;
+    }
+
+.healthcare-record-detail-title {
+    color: #102a43;
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.healthcare-record-detail-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    color: #243447;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+    .healthcare-record-detail-row:last-child {
+        margin-bottom: 0;
+    }
+
+.healthcare-record-detail-label {
+    color: #52657a;
+    font-weight: 600;
+}
+
+/* Record Information and Medical Notices */
+
+.healthcare-record-notice {
+    background: #fff8e6;
+    border: 1px solid #f2dfad;
+    color: #664d03;
+    border-radius: 10px;
+    padding: 17px 20px;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin-top: 24px;
+}
+
+.healthcare-record-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+@media (max-width: 767.98px) {
+    .healthcare-record-detail {
+        padding: 12px;
+    }
+
+    .healthcare-record-detail-row {
+        font-size: 0.82rem;
+    }
+}
+/* Hospital Manager - White Banner Headings */
+
+.hospital-page-header h1,
+.doctors-page-header h1,
+.appointments-page-header h1,
+.lab-page-header h1 {
+    color: #ffffff !important;
+}

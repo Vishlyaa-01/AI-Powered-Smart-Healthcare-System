@@ -1,0 +1,44 @@
+
+# Visual Studio
+.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+
+# NuGet packages
+**/packages/
+
+# Python virtual environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive configuration
+.env
+.env.*
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Healthcare uploaded documents
+SecureUploads/*
+!SecureUploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+*.zip
